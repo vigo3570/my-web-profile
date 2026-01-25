@@ -5,7 +5,7 @@ body {
 }
 
 header {
-    text-align: center;
+  text-align: center;
 }
 
 /* ภารกิจที่ 3: จัดสไตล์ .card */
@@ -19,11 +19,14 @@ header {
   border-radius: 8px;
 }
 
-/* ภารกิจที่ 4: จัดสไตล์รูปภาพ <img> */
+/* ภารกิจที่ 4: จัดสไตล์รูปภาพ <img> (แก้ไขขนาดที่นี่) */
 .card img {
-  border-radius: 50%;
+  width: 200px;         /* กำหนดความกว้างเป็น 200px */
+  height: 200px;        /* กำหนดความสูงเป็น 200px */
+  object-fit: cover;    /* ป้องกันรูปยืดหรือเบี้ยว */
+  border-radius: 50%;   /* ทำรูปทรงกลม */
   display: block;  
-  margin: 0 auto 15px;
+  margin: 0 auto 15px;  
 }
 
 /* ภารกิจที่ 5: จัดสไตล์ชื่อ #profile-name */
@@ -36,10 +39,12 @@ header {
 .bio {
   color: #666666;
   font-size: 14px;
+  text-align: center;   
 }
 
 /* ภารกิจที่ 7: จัดสไตล์ <ul> */
 ul {
   list-style-type: none;
   padding-left: 0;
+  text-align: center;   
 }
